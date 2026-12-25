@@ -3,16 +3,16 @@
   "toolchains": [
     {
       "name": "cosign",
-      "resolved": "3.1.6",
+      "resolved": "3.1.7",
       "sha256": {
-        "linux/amd64": "318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6"
+        "linux/amd64": "51c91de4d1a42872db0067b48518175e8cb08f6c1d53c21bdc8cb1c552f53afe"
       }
     },
     {
       "name": "grype",
-      "resolved": "0.122.1",
+      "resolved": "0.124.0",
       "sha256": {
-        "linux/amd64": "f1ba7e2917ee1395618de20a98da0aa7c0fb1788927797651047c50502a37538"
+        "linux/amd64": "eac3d7bfde660dcf286c32da3e470e1dd957fe5fe31bf4b32967587b35fb28fe"
       }
     },
     {
