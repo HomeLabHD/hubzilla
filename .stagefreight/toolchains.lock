@@ -17,9 +17,9 @@
     },
     {
       "name": "osv-scanner",
-      "resolved": "2.8.0",
+      "resolved": "2.8.1",
       "sha256": {
-        "linux/amd64": "8ef2f8645e489d8801cfa658c6e7baca2a51e8972170a09e80bedd4ccb768494"
+        "linux/amd64": "57f5f728d1d2e5fe74c38e9e900d3ce707316b206360cfc3a798eb997d183b1f"
       }
     },
     {
